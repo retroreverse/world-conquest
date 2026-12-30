@@ -1,0 +1,23 @@
+# Build outputs and temporary staging
+build/
+obj/
+out/
+ref/
+.wine/
+xdg-*/
+__pycache__/
+*.pyc
+*.OBJ
+*.obj
+*.DLL
+*.dll
+*.EXE
+*.exe
+*.MAP
+*.map
+*.LOG
+*.log
+*.BAK
+*.bak
+*.TD
+*.TR
