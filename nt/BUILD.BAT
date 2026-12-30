@@ -11,4 +11,5 @@ if errorlevel 1 exit /b 1
 if errorlevel 1 exit /b 1
 %BC5%\BIN\TLINK32 -V3.10 -Tpd -ap -m -s -L%BC5%\LIB %BC5%\LIB\c0d32.obj obj\CHRCONQ.obj+obj\wg3_compat.obj,out\CHRCONQ.DLL,out\CHRCONQ.MAP,%BC5%\LIB\cw32mti.lib+%BC5%\LIB\import32.lib+%WGDEV%\LIB\wgserver.lib+%WGDEV%\LIB\galgsbl.lib+%WGDEV%\LIB\galme.lib,CHRCONQ.DEF
 if errorlevel 1 exit /b 1
+if exist *.MSG %WGDEV%\BIN\WGSMSX.EXE *.MSG
 echo Built out\CHRCONQ.DLL
