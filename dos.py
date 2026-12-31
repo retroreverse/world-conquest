@@ -8,7 +8,7 @@ No window, no sound (SDL dummy drivers, DISPLAY unset).  Nothing but the batch r
 import os, subprocess, sys
 from pathlib import Path
 
-KIT = Path.home().joinpath('agent/dedos/research/point-patches-fromtag/work/td/build/drive')
+KIT = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research/point-patches-fromtag/work/td/build/drive'
 CONF = "[sdl]\noutput=texture\n[dosbox]\nmemsize=32\n[cpu]\ncore=normal\ncpu_cycles=max\n[mixer]\nnosound=true\n"
 
 

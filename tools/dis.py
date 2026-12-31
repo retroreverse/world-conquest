@@ -1,11 +1,12 @@
 """Disassemble a code segment of a DLL, with relocations by name:  dis.py DLL SEG [START END]
 
 objdump (16-bit) does the decoding.  Imported ordinals are named from the SDK import libraries."""
+import os
 import re, subprocess, sys, tempfile
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ne import NE
-LIBS = Path.home().joinpath('agent/dedos/research/point-patches-fromtag/work/td/build/drive/BBSV6/DLIB')
+LIBS = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research/point-patches-fromtag/work/td/build/drive/BBSV6/DLIB'
 
 
 def imports():

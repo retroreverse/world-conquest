@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Cross-platform Worldgroup 3.x NT build (CHRCONQ.DLL) using Borland C++ 5.0 (BCC32 + TLINK32)."""
+import os
 import shutil, sys
 from pathlib import Path
 
@@ -9,7 +10,7 @@ SRC = ROOT / 'SRC'
 OBJ = HERE / 'obj'
 OUT = HERE / 'out'
 
-DEDOS = Path.home().joinpath('agent/dedos')
+DEDOS = Path(os.environ.get('RETRO_WORKSPACE', '.'))
 BC = DEDOS / 'research/nt-gsbl/toolchain/BC5'
 LINK_BC = DEDOS / 'research/nt-gsbl/toolchain/BC50'
 WG3_INC = DEDOS / 'reconstructions/lord-nt-decomp/vendor/inc'
